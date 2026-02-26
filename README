@@ -1,0 +1,27 @@
+# Todo React Avançado
+
+Aplicação de lista de tarefas desenvolvida com React utilizando os recursos mais avançados do módulo:
+
+## Tecnologias utilizadas
+- React 18 + Vite
+- Context API + useContext
+- Custom Hook (`useLocalStorage`)
+- Memoization (`React.memo`, `useMemo`, `useCallback`)
+- Tailwind CSS
+- localStorage (persistência)
+
+## Funcionalidades
+- Adicionar tarefa
+- Marcar como concluída
+- Remover tarefa
+- Filtros (Todas / Pendentes / Concluídas)
+- Persistência de dados
+- Performance otimizada
+
+## Como rodar
+
+```bash
+git clone <seu-link>
+cd todo-react-avancado
+npm install
+npm run dev
